@@ -6,6 +6,7 @@ try {
   await initDb();
 } catch (err) {
   console.error('Kunde inte ansluta till databasen:', err.message);
+  if (err.cause) console.error('Orsak:', err.cause.message ?? err.cause);
   process.exit(1);
 }
 

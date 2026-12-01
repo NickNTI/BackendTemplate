@@ -2,9 +2,9 @@
 
 1. Kör följande i MariaDB Command Prompt:
 
-CREATE DATABASE minapp CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER 'minapp'@'localhost' IDENTIFIED BY 'byt-detta-losenord';
-GRANT ALL PRIVILEGES ON minapp.* TO 'minapp'@'localhost';
+CREATE DATABASE BackendTemplate CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE USER 'BackendTemplate'@'localhost' IDENTIFIED BY 'byt-detta-losenord';
+GRANT ALL PRIVILEGES ON BackendTemplate.* TO 'BackendTemplate'@'localhost';
 FLUSH PRIVILEGES;
 EXIT;
 
@@ -17,6 +17,7 @@ npm install
 npm run dev
 
 
+Obs! Får ni "Access denied" eller liknande, ändra DB_PORT=3306 i .env till DB_PORT=3307
 
 <h2>Beskrivning av filer</h2>
 
