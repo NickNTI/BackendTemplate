@@ -1,16 +1,19 @@
 <h2>Installation</h2>
 
 1. Kör följande i MariaDB Command Prompt:
+
 CREATE DATABASE minapp CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 CREATE USER 'minapp'@'localhost' IDENTIFIED BY 'byt-detta-losenord';
 GRANT ALL PRIVILEGES ON minapp.* TO 'minapp'@'localhost';
 FLUSH PRIVILEGES;
 EXIT;
 
-2. Släng alla filer in i en mapp, öppna CMD där och kör följande kommando för att installera:
+3. Släng alla filer in i en mapp, öppna CMD där och kör följande kommando för att installera:
+
 npm install
 
-3. Kör följande kommando:
+5. Kör följande kommando:
+
 npm run dev
 
 
